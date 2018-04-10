@@ -47,3 +47,5 @@ mkdir scrapytest
 virtualenv scrapytest
 source scrapytest/bin/activate
 ```
+
+installed scrapy into the virtualenv
