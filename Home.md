@@ -36,7 +36,9 @@ project = tutorial
 
 ## running this
 
-I initially thought `hashtag` in `scrapy crawl hashtag` meant, 'replace hashtag with the thing you're looking for`. D'oh. Overthinking much? Just `$scrapy crawl hashtag` and it'll ask you for the tag you want.
+I initially thought `hashtag` in `scrapy crawl hashtag` meant, 'replace hashtag with the thing you're looking for'. D'oh. 
+
+Overthinking much? Just `$scrapy crawl hashtag` and it'll ask you for the tag you want.
 
 Also, for posterity:
 
